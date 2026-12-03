@@ -4,7 +4,7 @@ A runnable workflow prototype that turns a creator persona into structured conte
 
 **Status:** Public documentation package for a separately maintained runnable prototype with deterministic Mock AI and browser-local persistence. This repository commit is documentation-only; no production model quality or live social-platform integration is claimed.
 
-**Role lens:** AI Product Management · Workflow Design · Rapid Prototyping · Frontend Product Delivery
+**Role lens:** AI Product Engineering · Workflow Design · Rapid Prototyping · Frontend Product Delivery
 
 ![Content operations workflow](assets/portfolio-signal.svg)
 
